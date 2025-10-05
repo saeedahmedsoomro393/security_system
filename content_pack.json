@@ -1,0 +1,432 @@
+{
+  "university": {
+    "name": "Central Digital University",
+    "domain": "cdu.edu.pk",
+    "established": 2018,
+    "location": "Islamabad, Pakistan",
+    "colors": {
+      "primary": "#003366",
+      "secondary": "#0066cc",
+      "accent": "#ff6600"
+    },
+    "tagline": "Pioneering digital education for the leaders of tomorrow"
+  },
+  "staff": [
+    {
+      "id": "ahmedsaeed",
+      "name": "Dr. Ahmed Saeed",
+      "title": "Professor of Computer Science",
+      "department": "Computer Science",
+      "email": "ahmedsaeed@cdu.edu.pk",
+      "phone": "+92 51 9250 4571",
+      "office": "Digital Campus - CS Block 301",
+      "specialization": "Advanced Programming, Software Engineering",
+      "qualification": "PhD Computer Science (FAST-NUCES)"
+    },
+    {
+      "id": "farahkhan",
+      "name": "Dr. Farah Khan",
+      "title": "Professor of Cybersecurity",
+      "department": "Computer Science",
+      "email": "farahkhan@cdu.edu.pk",
+      "phone": "+92 51 9250 4572",
+      "office": "Digital Campus - CS Block 401",
+      "specialization": "Network Security, Ethical Hacking",
+      "qualification": "PhD Cybersecurity (COMSATS)"
+    },
+    {
+      "id": "alishah",
+      "name": "Dr. Ali Shah",
+      "title": "Professor of Mathematics",
+      "department": "Mathematics",
+      "email": "alishah@cdu.edu.pk",
+      "phone": "+92 51 9250 4573",
+      "office": "Digital Campus - Math Block 205",
+      "specialization": "Statistics, Data Analysis",
+      "qualification": "PhD Mathematics (QAU)"
+    },
+    {
+      "id": "syedhasan",
+      "name": "Dr. Syed Hassan",
+      "title": "Dean of Students",
+      "department": "Administration",
+      "email": "syedhasan@cdu.edu.pk",
+      "phone": "+92 51 9250 4574",
+      "office": "Administrative Block - Room 100",
+      "specialization": "Student Affairs, Academic Policy",
+      "qualification": "PhD Education Management (AIOU)"
+    },
+    {
+      "id": "ayeshanoor",
+      "name": "Ms. Ayesha Noor",
+      "title": "Academic Advisor",
+      "department": "Student Services",
+      "email": "ayeshanoor@cdu.edu.pk",
+      "phone": "+92 51 9250 4575",
+      "office": "Student Services Block - Room 150",
+      "specialization": "Academic Planning, Career Guidance",
+      "qualification": "MS Education (IIUI)"
+    },
+    {
+      "id": "umarsiddiqui",
+      "name": "Mr. Umar Siddiqui",
+      "title": "IT Director",
+      "department": "Information Technology",
+      "email": "umarsiddiqui@cdu.edu.pk",
+      "phone": "+92 51 9250 4576",
+      "office": "IT Center - Server Room 200",
+      "specialization": "System Administration, Network Management",
+      "qualification": "MS Computer Science (NUST)"
+    }
+  ],
+  "courses": [
+    {
+      "code": "CS-101",
+      "title": "Introduction to Programming",
+      "credits": 3,
+      "instructor": "Dr. Ahmed Saeed",
+      "description": "Fundamentals of programming using Python. Variables, control structures, functions, and basic data structures.",
+      "prerequisites": "None",
+      "schedule": "MWF 9:00-10:00 AM"
+    },
+    {
+      "code": "CS-201",
+      "title": "Data Structures",
+      "credits": 3,
+      "instructor": "Dr. Ahmed Saeed",
+      "description": "Advanced data structures including arrays, linked lists, stacks, queues, trees, and graphs.",
+      "prerequisites": "CS-101",
+      "schedule": "TTh 10:00-11:30 AM"
+    },
+    {
+      "code": "CS-301",
+      "title": "Advanced Programming",
+      "credits": 3,
+      "instructor": "Dr. Ahmed Saeed",
+      "description": "Object-oriented programming, design patterns, and software engineering principles.",
+      "prerequisites": "CS-201, CS-202",
+      "schedule": "MWF 10:00-11:00 AM"
+    },
+    {
+      "code": "CS-401",
+      "title": "Cybersecurity Fundamentals",
+      "credits": 3,
+      "instructor": "Dr. Farah Khan",
+      "description": "Introduction to cybersecurity concepts, threat analysis, and defensive strategies with focus on Pakistan's digital security landscape and PECA compliance.",
+      "prerequisites": "CS-301, MATH-200",
+      "schedule": "TTh 2:00-3:30 PM"
+    },
+    {
+      "code": "CS-501",
+      "title": "Advanced Machine Learning",
+      "credits": 3,
+      "instructor": "Dr. Ahmed Saeed",
+      "description": "Deep learning, neural networks, and advanced ML algorithms for real-world applications.",
+      "prerequisites": "CS-401, MATH-301",
+      "schedule": "MWF 2:00-3:00 PM"
+    },
+    {
+      "code": "MATH-320",
+      "title": "Applied Statistics",
+      "credits": 3,
+      "instructor": "Dr. Ali Shah",
+      "description": "Statistical methods and probability theory with applications to computer science and data analysis in Pakistani industries.",
+      "prerequisites": "MATH-101",
+      "schedule": "MWF 1:00-2:00 PM"
+    },
+    {
+      "code": "MGT-250",
+      "title": "Digital Marketing",
+      "credits": 3,
+      "instructor": "Dr. Sana Ahmed",
+      "description": "Digital marketing strategies, social media marketing, and e-commerce in Pakistan's digital economy.",
+      "prerequisites": "None",
+      "schedule": "MW 1:00-2:30 PM"
+    },
+    {
+      "code": "ENG-302",
+      "title": "Business Communication",
+      "credits": 3,
+      "instructor": "Prof. Saira Naz",
+      "description": "Professional communication skills, report writing, and presentation techniques for Pakistani business environment.",
+      "prerequisites": "ENG-101",
+      "schedule": "TTh 11:00-12:30 PM"
+    },
+    {
+      "code": "PSY-101",
+      "title": "General Psychology",
+      "credits": 3,
+      "instructor": "Dr. Imran Khalil",
+      "description": "Introduction to psychological principles, human behavior, and mental processes.",
+      "prerequisites": "None",
+      "schedule": "MWF 11:00-12:00 PM"
+    },
+    {
+      "code": "ISL-101",
+      "title": "Islamic Studies",
+      "credits": 2,
+      "instructor": "Prof. Muhammad Yusuf",
+      "description": "Compulsory course covering Islamic history, teachings, and contemporary issues as per HEC requirements.",
+      "prerequisites": "None",
+      "schedule": "MW 9:00-10:00 AM"
+    },
+    {
+      "code": "PAK-101", 
+      "title": "Pakistan Studies",
+      "credits": 2,
+      "instructor": "Prof. Saima Rashid",
+      "description": "Compulsory course covering Pakistan's history, geography, political system, and socio-economic development as per HEC requirements.",
+      "prerequisites": "None",
+      "schedule": "TTh 9:00-10:00 AM"
+    },
+    {
+      "code": "MGT-301",
+      "title": "Digital Entrepreneurship",
+      "credits": 3,
+      "instructor": "Dr. Hassan Raza",
+      "description": "Startup ecosystem in Pakistan, digital business models, and entrepreneurship in emerging markets.",
+      "prerequisites": "MGT-250",
+      "schedule": "MW 3:00-4:30 PM"
+    },
+    {
+      "code": "MATH-301",
+      "title": "Cryptography and Number Theory",
+      "credits": 3,
+      "instructor": "Dr. Rashid Ahmad",
+      "description": "Mathematical foundations of cryptography with applications to cybersecurity and blockchain technology in Pakistan's fintech sector.",
+      "prerequisites": "MATH-320",
+      "schedule": "TTh 1:00-2:30 PM"
+    },
+    {
+      "code": "CS-502",
+      "title": "Quantum Computing Fundamentals",
+      "credits": 3,
+      "instructor": "Dr. Ahmed Saeed",
+      "description": "Introduction to quantum computing principles, algorithms, and applications in emerging technology sectors.",
+      "prerequisites": "CS-501, MATH-301",
+      "schedule": "MWF 3:00-4:00 PM"
+    }
+  ],
+  "news": [
+    {
+      "slug": "fall-2025-registration",
+      "title": "Fall 2025 Registration Opens",
+      "date": "2025-03-10",
+      "author": "Admissions Office",
+      "category": "Academic",
+      "excerpt": "Early registration for Fall 2025 semester begins March 15th. Priority registration for current students ends April 1st.",
+      "featured": true
+    },
+    {
+      "slug": "cybersecurity-lab-launch",
+      "title": "New Cybersecurity Lab Launched",
+      "date": "2025-03-08",
+      "author": "IT Department",
+      "category": "Technology",
+      "excerpt": "State-of-the-art virtual cybersecurity lab now available to all students. Features real-world simulation environments.",
+      "featured": true
+    },
+    {
+      "slug": "spring-2025-orientation",
+      "title": "Spring 2025 Orientation Schedule",
+      "date": "2025-02-15",
+      "author": "Student Services",
+      "category": "Campus",
+      "excerpt": "New student orientation sessions scheduled for February 20-22. Virtual and in-person options available."
+    },
+    {
+      "slug": "new-faculty-announcements",
+      "title": "New Faculty Announcements",
+      "date": "2025-02-01",
+      "author": "Academic Affairs",
+      "category": "Faculty",
+      "excerpt": "Welcome three new faculty members joining our computer science and mathematics departments."
+    },
+    {
+      "slug": "student-achievements",
+      "title": "Student Achievement Awards",
+      "date": "2025-01-25",
+      "author": "Dean of Students",
+      "category": "Student Life",
+      "excerpt": "Celebrating outstanding student achievements in academics, research, and community service."
+    },
+    {
+      "slug": "digital-library-expansion",
+      "title": "Digital Library Expansion",
+      "date": "2025-01-15",
+      "author": "Library Services",
+      "category": "Academic",
+      "excerpt": "New digital resources and databases now available, expanding our collection by 30%."
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1,
+      "title": "System Maintenance Scheduled",
+      "message": "System maintenance scheduled for March 25th, 2:00-4:00 AM PKT. Student portal and library services may be temporarily unavailable.",
+      "type": "warning",
+      "date": "2025-03-20",
+      "expires": "2025-03-26"
+    },
+    {
+      "id": 2,
+      "title": "Add/Drop Deadline Reminder",
+      "message": "Reminder: The add/drop deadline for Spring 2025 is March 30th. Make sure to finalize your course schedule.",
+      "type": "info",
+      "date": "2025-03-15",
+      "expires": "2025-03-31"
+    },
+    {
+      "id": 3,
+      "title": "Financial Aid Applications",
+      "message": "Fall 2025 financial aid applications are now being accepted. Apply early for best consideration.",
+      "type": "success",
+      "date": "2025-03-01",
+      "expires": "2025-05-01"
+    },
+    {
+      "id": 4,
+      "title": "Career Fair Registration",
+      "message": "Virtual Career Fair on April 15th. Register now to connect with top employers in technology.",
+      "type": "info",
+      "date": "2025-02-28",
+      "expires": "2025-04-16"
+    },
+    {
+      "id": 5,
+      "title": "Mid-Semester Break Schedule",
+      "message": "Mid-semester break begins April 15th. Classes resume April 22nd. Enjoy your break!",
+      "type": "info",
+      "date": "2025-02-20",
+      "expires": "2025-04-23"
+    }
+  ],
+  "academic_calendar": [
+    {
+      "date": "2025-02-24",
+      "event": "Spring Semester Begins",
+      "type": "academic"
+    },
+    {
+      "date": "2025-03-15",
+      "event": "Priority Registration Begins",
+      "type": "registration"
+    },
+    {
+      "date": "2025-03-30",
+      "event": "Add/Drop Deadline",
+      "type": "deadline"
+    },
+    {
+      "date": "2025-04-01",
+      "event": "Priority Registration Ends",
+      "type": "registration"
+    },
+    {
+      "date": "2025-04-15",
+      "event": "Mid-Semester Break Begins",
+      "type": "break"
+    },
+    {
+      "date": "2025-04-22",
+      "event": "Classes Resume",
+      "type": "academic"
+    },
+    {
+      "date": "2025-05-10",
+      "event": "Final Exams Begin",
+      "type": "exam"
+    },
+    {
+      "date": "2025-05-17",
+      "event": "Spring Semester Ends",
+      "type": "academic"
+    },
+    {
+      "date": "2025-05-25",
+      "event": "Result Announcement",
+      "type": "academic"
+    },
+    {
+      "date": "2025-09-07",
+      "event": "Fall Semester Begins",
+      "type": "academic"
+    },
+    {
+      "date": "2025-03-01",
+      "event": "Ramadan Schedule - Adjusted Class Timings",
+      "type": "academic"
+    }
+  ],
+  "sample_students": [
+    {
+      "id": "CS2025001",
+      "name": "Ahmed Hassan",
+      "email": "ahmedhasan@student.cdu.edu.pk",
+      "program": "BS Computer Science",
+      "year": "Junior",
+      "gpa": 3.68,
+      "status": "Active"
+    },
+    {
+      "id": "CS2025002",
+      "name": "Fatima Malik",
+      "email": "fatimamalik@student.cdu.edu.pk",
+      "program": "BS Cybersecurity",
+      "year": "Senior",
+      "gpa": 3.85,
+      "status": "Active"
+    },
+    {
+      "id": "BUS2025003",
+      "name": "Mohammad Ali",
+      "email": "mohammadali@student.cdu.edu.pk",
+      "program": "BS Information Technology",
+      "year": "Sophomore",
+      "gpa": 3.45,
+      "status": "Active"
+    }
+  ],
+  "pakistani_holidays": [
+    {
+      "date": "2025-02-05",
+      "event": "Kashmir Day",
+      "type": "national_holiday"
+    },
+    {
+      "date": "2025-03-23",
+      "event": "Pakistan Day",
+      "type": "national_holiday"
+    },
+    {
+      "date": "2025-03-31",
+      "event": "Eid ul-Fitr (Subject to Moon Sighting)",
+      "type": "religious_holiday"
+    },
+    {
+      "date": "2025-05-01",
+      "event": "Labour Day",
+      "type": "national_holiday"
+    },
+    {
+      "date": "2025-06-07",
+      "event": "Eid ul-Adha (Subject to Moon Sighting)",
+      "type": "religious_holiday"
+    },
+    {
+      "date": "2025-08-14",
+      "event": "Independence Day",
+      "type": "national_holiday"
+    },
+    {
+      "date": "2025-09-06",
+      "event": "Eid Milad-un-Nabi (12 Rabi' al-Awwal, Subject to Moon Sighting)",
+      "type": "religious_holiday"
+    },
+    {
+      "date": "2025-11-09",
+      "event": "Iqbal Day",
+      "type": "national_holiday"
+    }
+  ]
+}

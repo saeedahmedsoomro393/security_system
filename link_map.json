@@ -1,0 +1,63 @@
+{
+  "related_links": {
+    "admissions": [
+      {"title": "Application Deadlines", "url": "/admissions#deadlines", "description": "Important dates for Fall 2025"},
+      {"title": "Financial Aid", "url": "/financial-aid", "description": "Scholarships and funding options"},
+      {"title": "Campus Tours", "url": "/admissions#tours", "description": "Schedule your visit"}
+    ],
+    "academics": [
+      {"title": "Course Catalog", "url": "/course/catalog", "description": "Browse all available courses"},
+      {"title": "Academic Calendar", "url": "/academic-calendar", "description": "Important academic dates"},
+      {"title": "Degree Requirements", "url": "/academics/requirements", "description": "Program requirements"}
+    ],
+    "student_life": [
+      {"title": "Housing", "url": "/housing", "description": "Residence hall information"},
+      {"title": "Dining Services", "url": "/dining", "description": "Meal plans and locations"},
+      {"title": "Student Organizations", "url": "/organizations", "description": "Get involved on campus"}
+    ],
+    "resources": [
+      {"title": "Library Databases", "url": "/library#databases", "description": "Research resources"},
+      {"title": "Career Services", "url": "/career-services", "description": "Job search assistance"},
+      {"title": "Academic Success Center", "url": "/tutoring", "description": "Tutoring and support"}
+    ],
+    "support": [
+      {"title": "IT Help Desk", "url": "/helpdesk", "description": "Technical support"},
+      {"title": "Student Services", "url": "/services", "description": "Campus support services"},
+      {"title": "Emergency Information", "url": "/emergency", "description": "Safety procedures"}
+    ]
+  },
+  "quick_links": [
+    {"title": "Student Portal", "url": "/login", "icon": "person-circle"},
+    {"title": "Course Registration", "url": "/registration", "icon": "calendar-plus"},
+    {"title": "Grades & Transcripts", "url": "/grades", "icon": "file-text"},
+    {"title": "Pay Bills", "url": "/billing", "icon": "credit-card"},
+    {"title": "Library", "url": "/library", "icon": "book"},
+    {"title": "Campus Map", "url": "/map", "icon": "geo-alt"}
+  ],
+  "footer_links": {
+    "about": [
+      {"title": "About CDU", "url": "/about"},
+      {"title": "Leadership", "url": "/leadership"},
+      {"title": "History", "url": "/history"},
+      {"title": "Accreditation", "url": "/accreditation"}
+    ],
+    "academics": [
+      {"title": "Schools & Colleges", "url": "/schools"},
+      {"title": "Programs", "url": "/programs"},
+      {"title": "Research", "url": "/research"},
+      {"title": "Faculty", "url": "/faculty"}
+    ],
+    "student_services": [
+      {"title": "Registrar", "url": "/registrar"},
+      {"title": "Financial Aid", "url": "/financial-aid"},
+      {"title": "Student Life", "url": "/student-life"},
+      {"title": "Health Services", "url": "/health"}
+    ],
+    "resources": [
+      {"title": "Library", "url": "/library"},
+      {"title": "IT Services", "url": "/it"},
+      {"title": "Alumni", "url": "/alumni"},
+      {"title": "Give to CDU", "url": "/giving"}
+    ]
+  }
+}
